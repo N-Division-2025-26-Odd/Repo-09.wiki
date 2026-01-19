@@ -49,3 +49,5 @@
 
 
 6.5 Bill Of Materials
+
+<img width="385" height="600" alt="image" src="https://github.com/user-attachments/assets/fbad2eba-18bc-41e7-bd8c-0e55d37e8c2e" />
