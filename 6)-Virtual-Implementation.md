@@ -19,20 +19,15 @@
 
 6.2 3D Modelling
 
+<img width="1251" height="550" alt="image" src="https://github.com/user-attachments/assets/a6700306-5428-4721-a38c-6d4c9f3dd61a" />
 
+<img width="1241" height="569" alt="image" src="https://github.com/user-attachments/assets/77fb82e1-389e-42c4-b972-07d37820c99e" />
 
+<img width="1264" height="610" alt="image" src="https://github.com/user-attachments/assets/7075469c-c24c-46a9-b2e7-01f991a06461" />
 
+<img width="1241" height="553" alt="image" src="https://github.com/user-attachments/assets/7b7773ba-21ed-4da5-9a53-8d6353c8a63b" />
 
-
-
-
-6.2.2 3D assemblies
-
-
-
-
-
-
+<img width="1248" height="550" alt="image" src="https://github.com/user-attachments/assets/b551d9f7-4c9a-4400-bc47-04cbc45aa402" /
 
 
 
