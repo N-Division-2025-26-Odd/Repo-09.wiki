@@ -63,6 +63,9 @@ Sprint 4: Final Assembly & Functional Check
 
 7.5 BOM Sheet
 
+<img width="394" height="583" alt="image" src="https://github.com/user-attachments/assets/c9863d92-7190-4c72-917c-e2254ba57eef" />
+
+
 
 
 
