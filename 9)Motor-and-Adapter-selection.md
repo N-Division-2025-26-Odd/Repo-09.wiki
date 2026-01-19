@@ -14,6 +14,33 @@ Decide Acceleration=1 m/s^2
 
 
 Force=1.3*39.04*1=50.75
+Torque=T=F*r
+
+=50.75*6=304.5/1000=0.3045
+
+5V adapter 
+
+
+
+Y-axis Adapter Selection 
+
+
+Mass of stepper handle =39.04 gms
+
+
+Decide Acceleration=1 m/s^2
+
+
+Force=1.3*39.04*1=50.75
+
+
+Torque=T=F*r
+
+
+=50.75*6=304.5/1000=0.3045
+
+
+5V adapter 
 
 
 7.1 MOTOR SIZING CALCULATIONS
@@ -50,7 +77,7 @@ NEMA-17 Stepper Motor
 Rated torque = 4.8 kg-cm = 0.47 N-m
 (Current rating: 2.5 A)
 
-✔ Selected motor torque > required torque → Safe
+ Selected motor torque > required torque → Safe
 
 Y-AXIS MOTOR CALCULATIONS:
 
@@ -76,7 +103,7 @@ Motor selected:
 NEMA-17 Stepper Motor
 Rated torque = 0.47 N-m
 
-✔ Selected motor torque > required torque → Safe
+ Selected motor torque > required torque → Safe
 
 Z-AXIS MOTOR CALCULATIONS:
 
@@ -98,32 +125,4 @@ Motor selected:
 Rated torque = 1.0 kg-cm = 0.098 N-m
 (Current rating: 650 mA)
 
-✔ Servo torque > required torque → Safe
-
-Torque=T=F*r
-
-=50.75*6=304.5/1000=0.3045
-
-5V adapter 
-
-
-
-Y-axis Adapter Selection 
-
-
-Mass of stepper handle =39.04 gms
-
-
-Decide Acceleration=1 m/s^2
-
-
-Force=1.3*39.04*1=50.75
-
-
-Torque=T=F*r
-
-
-=50.75*6=304.5/1000=0.3045
-
-
-5V adapter 
+ Servo torque > required torque → Safe
